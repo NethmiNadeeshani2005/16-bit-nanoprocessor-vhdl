@@ -1,0 +1,51 @@
+# 16-bit-nanoprocessor-vhdl
+
+
+# Vivado temporary and generated directories
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+.jobs/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.str
+*.debug
+
+# Generated reports and checkpoints
+*.rpt
+*.dcp
+*.vds
+*.pb
+*.hwdef
+
+# Generated simulation files
+*.wdb
+*.vcd
+*.wcfg
+*_funcsim.v
+*_funcsim.vhdl
+*_stub.v
+*_stub.vhdl
+
+# Generated programming files
+*.bit
+*.bin
+*.mcs
+*.ltx
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup.*
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
